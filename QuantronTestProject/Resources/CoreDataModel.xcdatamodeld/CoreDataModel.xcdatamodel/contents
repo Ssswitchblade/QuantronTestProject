@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="24299" systemVersion="24G90" minimumToolsVersion="Automatic" sourceLanguage="Swift" usedWithSwiftData="YES" userDefinedModelVersionIdentifier="">
+    <entity name="TaskDBModel" representedClassName="TaskDBModel" syncable="YES">
+        <attribute name="apiID" optional="YES" attributeType="String"/>
+        <attribute name="completed" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="date" attributeType="String"/>
+        <attribute name="id" attributeType="String"/>
+        <attribute name="isLocallyDeleted" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="isSynced" attributeType="Boolean" usesScalarValueType="YES"/>
+        <attribute name="name" attributeType="String"/>
+        <attribute name="photoBase64" optional="YES" attributeType="String" allowsExternalBinaryDataStorage="YES"/>
+    </entity>
+</model>
